@@ -9,6 +9,7 @@ HAMRAHAVAL
 HAMRAH_AVAL
 HamrahYar
 HamraheMan
+IRANCELL
 Irancell
 Irancell4U
 IrancellFIN
